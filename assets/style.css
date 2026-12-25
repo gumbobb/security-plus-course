@@ -444,6 +444,17 @@ select{min-height:46px;border:2px solid var(--rule);border-radius:12px;backgroun
   .theater{grid-template-columns:minmax(0,1fr)}
   .vlist{max-height:none}
 }
+@media (min-width:901px) and (max-width:1240px){
+  /* each line's name moves above its stops, so eight labels fit side by side */
+  .map{grid-template-columns:minmax(0,1fr) 62px;column-gap:14px;row-gap:12px}
+  .lname{padding:0;align-items:center}
+  .lname .bul{margin:0}
+  .lname b,.lname small{display:inline}
+  .lname b{margin-right:10px;font-size:17px}
+  .stops{grid-column:1;min-height:84px;margin-bottom:12px}
+  .stops::before{left:0;right:-26px}
+  .terminal{grid-column:2;grid-row:1/11;margin-top:0;margin-bottom:12px}
+}
 @media (max-width:900px){
   .maphead,.two,.examq{grid-template-columns:minmax(0,1fr)}
   /* the map turns into five vertical lines */
