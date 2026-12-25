@@ -454,6 +454,7 @@ select{min-height:46px;border:2px solid var(--rule);border-radius:12px;backgroun
   .stops{grid-column:1;min-height:84px;margin-bottom:12px}
   .stops::before{left:0;right:-26px}
   .terminal{grid-column:2;grid-row:1/11;margin-top:0;margin-bottom:12px}
+  .prog{grid-template-columns:minmax(520px,1.5fr) minmax(0,1fr);gap:36px 40px}
 }
 @media (max-width:900px){
   .maphead,.two,.examq{grid-template-columns:minmax(0,1fr)}

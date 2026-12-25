@@ -318,7 +318,7 @@ function progressPage(root) {
     : h('button', { class: 'btn small alt', type: 'button', onclick: () => drawWipe(true) }, 'Erase my progress'));
   drawWipe(false);
   fill(root, h('div', { class: 'band' }, h('div', { class: 'wrap' }, h('h1', { class: 'pt' }, 'My progress'),
-    h('div', { class: 'two', style: 'margin-top:26px' },
+    h('div', { class: 'two prog', style: 'margin-top:26px' },
       h('section', {}, h('h2', {}, 'Stops'), h('table', { class: 'grid5' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Stop'), COURSE.steps.map(s => h('th', { scope: 'col', class: 'c' }, s[1])), h('th', { scope: 'col', class: 'num' }, 'Best quiz'))),
         h('tbody', {}, ids.map(id => h('tr', { 'data-d': domainOf(id) }, h('td', {}, h('a', { href: `#lesson-${slug(id)}` }, h('b', {}, id), h('span', { class: 'tn' }, ' ' + LESSONS[id].title))),
           COURSE.steps.map(([s, t]) => h('td', { class: 'c' }, stepDone(id, s) ? h('span', { class: 'dot on' }, icon('check', t + ' done')) : h('span', { class: 'dot', role: 'img', 'aria-label': t + ' not done' }))),
